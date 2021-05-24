@@ -1,6 +1,12 @@
 import { AddressZero } from '@ethersproject/constants'
 import { deployments, ethers } from 'hardhat'
-import { DailyLimitModule, ERC20Mintable, GnosisSafe, MultiSend, SocialRecoveryModule } from '../../typechain'
+import {
+  DailyLimitModule,
+  ERC20Mintable,
+  GnosisSafe,
+  MultiSend,
+  SocialRecoveryModule
+} from '../../typechain'
 
 export const getSafeSingleton = async () => {
   const SafeDeployment = await deployments.get('GnosisSafe')
