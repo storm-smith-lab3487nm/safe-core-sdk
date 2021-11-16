@@ -1,4 +1,4 @@
-name: Hardhat Test
+name: Monorepo Test
 on: [push, pull_request]
 env:
   INFURA_KEY: ${{ secrets.INFURA_KEY }}
